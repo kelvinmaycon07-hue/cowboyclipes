@@ -85,7 +85,7 @@ body * {
   transform: translateY(-50%);
   cursor: pointer;
 
-  transition: left 2s ease;
+  transition: left 0.2s ease;
 }
 
 .light #switch button {
