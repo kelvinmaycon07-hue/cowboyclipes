@@ -23,8 +23,6 @@ Começando no Discover da Rocketseat do zero, ainda engatinhando,Tenho 33 anos d
 <p align="center">
   <img alt="cowboyclipes preview" src="./cover_CowboyClipes.jpg" width="100%">
 </p>
-
-## 🚀 Tecnologias
 </p>
 
 ## 🚀 Tecnologias
