@@ -1,7 +1,7 @@
 <h1 align="center"> cowboyclipes </h1>
 
 <p align="center">
-Começando no Discover da Rocketseat do zero, ainda engatinhando,Tenho 33 anos de idade e não sabia nada sobre programação, mas estou aqui provando que nunca é tarde para aprender e evoluir! 🤠🚀
+Começando no Discover da Rocketseat do zero, ainda engatinhando. Tenho 33 anos de idade e não sabia nada sobre programação, mas estou aqui provando que nunca é tarde para aprender e evoluir! 🤠🚀
 </p>
 
 <p align="center">
@@ -18,11 +18,7 @@ Começando no Discover da Rocketseat do zero, ainda engatinhando,Tenho 33 anos d
 <br>
 
 <p align="center">
- <br>
-
-<p align="center">
   <img alt="cowboyclipes preview" src="./cover_CowboyClipes.jpg" width="100%">
-</p>
 </p>
 
 ## 🚀 Tecnologias
@@ -50,4 +46,4 @@ Esse projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para ma
 
 ---
 
-Feito com ♥ por Cowboy Clipes 👋 [Participe da comunidade da Rocketseat!](https://discord.gg/rocketseat)
+Feito com ❤️ por Cowboy Clipes 👋 [Participe da comunidade da Rocketseat!](https://discord.gg/rocketseat)
