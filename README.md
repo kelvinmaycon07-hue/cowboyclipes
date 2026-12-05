@@ -1,7 +1,7 @@
 <h1 align="center"> cowboyclipes </h1>
 
 <p align="center">
-Começando no Discover da Rocketseat do zero, ainda engatinhando. Tenho 33 anos de idade e não sabia nada sobre programação, mas estou aqui provando que nunca é tarde para aprender e evoluir! 🤠🚀
+Começando no Discover da Rocketseat do zero, ainda engatinhando,Tenho 33 anos de idade e não sabia nada sobre programação, mas estou aqui provando que nunca é tarde para aprender e evoluir! 🤠🚀
 </p>
 
 <p align="center">
